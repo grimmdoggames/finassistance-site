@@ -292,12 +292,11 @@ body.menu-open .header .brand__name { color: #fff; }
 .hero__scroll:hover { border-color: #fff; }
 .hero__scroll-line {
   width: 0.25rem; height: 0.5rem; border-radius: 0.125rem; background: #fff;
-  animation: scrollHint 1.8s var(--ease) infinite;
+  animation: scrollHint 1.8s cubic-bezier(.65, 0, .35, 1) infinite;
 }
 @keyframes scrollHint {
-  0% { transform: translateY(0); opacity: 1; }
-  70% { transform: translateY(0.75rem); opacity: 0; }
-  100% { transform: translateY(0); opacity: 0; }
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(0.75rem); }
 }
 
 /* hero intro animation */
