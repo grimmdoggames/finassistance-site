@@ -121,6 +121,9 @@
         const st = frame.contentDocument.createElement('style');
         st.textContent = 'html{scrollbar-width:none}html::-webkit-scrollbar{display:none}';
         frame.contentDocument.head.appendChild(st);
+        // превью всегда открывается с первого экрана
+        frame.contentWindow.history.scrollRestoration = 'manual';
+        frame.contentWindow.scrollTo({ top: 0, behavior: 'instant' });
       } catch (e) { /* другой источник — оставляем как есть */ }
     });
     fit();
