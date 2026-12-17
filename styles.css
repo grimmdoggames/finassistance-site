@@ -216,6 +216,8 @@ body.menu-open .header .brand__name { color: #fff; }
   min-height: 100vh;
   min-height: 100svh;
   display: flex; flex-direction: column; justify-content: flex-end;
+  /* место под шапку: на низких окнах экран растёт, а не залезает под меню */
+  padding-top: calc(var(--header-h) + 40px);
   color: #fff;
   background: var(--navy-deep);
   overflow: hidden;
