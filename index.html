@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FinAssistance — финансовый консалтинг для бизнеса</title>
+  <meta name="description" content="АО «FinAssistance»: финансовый анализ, планирование, управление ресурсами и консультации для бизнеса. Корпоративные документы общества.">
+  <meta name="theme-color" content="#02063A">
+  <!-- Черновик на согласовании: убрать noindex при переносе на finassistance.uz -->
+  <meta name="robots" content="noindex">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FinAssistance — финансовый консалтинг для бизнеса">
+  <meta property="og:description" content="Помогаем принимать взвешенные финансовые решения, эффективно управлять ресурсами и находить возможности для развития бизнеса.">
+  <meta property="og:image" content="assets/img/hero-poster.jpg">
+  <meta property="og:url" content="https://finassistance.uz/">
+
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/img/hero-poster.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<!-- ============ Header ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a class="brand" href="#top" aria-label="FinAssistance — на главную">
+      <img class="brand__mark brand__mark--light" src="assets/mark-white.svg" alt="" width="40" height="26">
+      <img class="brand__mark brand__mark--dark" src="assets/mark-navy.svg" alt="" width="40" height="26">
+      <span class="brand__name">FinAssistance</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#about">О компании</a>
+      <a href="#activity">Деятельность</a>
+      <a href="#strategy">Стратегия</a>
+      <a href="#services">Услуги</a>
+      <a href="#documents">Документы</a>
+    </nav>
+
+    <a class="btn btn--ghost header__cta" href="#contacts">Связаться</a>
+
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav" hidden>
+  <nav class="container mobile-nav__list" aria-label="Мобильная навигация">
+    <a href="#about"><span>01</span>О компании</a>
+    <a href="#activity"><span>02</span>Деятельность</a>
+    <a href="#strategy"><span>03</span>Стратегия</a>
+    <a href="#services"><span>04</span>Услуги</a>
+    <a href="#documents"><span>05</span>Документы</a>
+    <a href="#contacts"><span>06</span>Контакты</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" id="top">
+    <div class="hero__media" aria-hidden="true">
+      <video class="hero__video" id="hero-video" muted loop playsinline preload="metadata"
+             poster="assets/img/hero-poster.jpg"
+             data-src-desktop-webm="assets/video/hero-1080.webm"
+             data-src-desktop-mp4="assets/video/hero-1080.mp4"
+             data-src-mobile-mp4="assets/video/hero-720.mp4"></video>
+      <div class="hero__shade"></div>
+    </div>
+
+    <div class="container hero__content">
+      <div class="hero__main">
+        <p class="eyebrow eyebrow--light reveal-line"><span>Акционерное общество «FinAssistance»</span></p>
+        <h1 class="hero__title">
+          <span class="reveal-line"><span>Финансовый консалтинг</span></span>
+          <span class="reveal-line"><span>для бизнеса</span></span>
+        </h1>
+      </div>
+      <div class="hero__side">
+        <p class="hero__lead reveal-fade">Помогаем принимать взвешенные финансовые решения, эффективно управлять ресурсами и находить возможности для развития бизнеса.</p>
+        <div class="hero__actions reveal-fade">
+          <a class="btn btn--light" href="#services">Услуги
+            <svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#documents"><span>Документы<span class="hide-sm"> общества</span></span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container hero__bar reveal-fade">
+      <ul class="hero__list">
+        <li>Финансовый анализ</li>
+        <li>Финансовое планирование</li>
+        <li>Управление ресурсами</li>
+        <li>Консультации для бизнеса</li>
+      </ul>
+      <a class="hero__scroll" href="#about" aria-label="Прокрутить к разделу «О компании»">
+        <span class="hero__scroll-line"></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ 01 About ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="section__num">01</span>
+        <span class="section__label">О компании</span>
+      </header>
+
+      <div class="about">
+        <h2 class="statement reveal">FinAssistance предоставляет консультационные решения в&nbsp;области финансового управления и&nbsp;помогает бизнесу <em>системно</em> подходить к&nbsp;работе с&nbsp;финансовыми ресурсами.</h2>
+
+        <div class="about__aside reveal">
+          <p class="muted">В центре внимания — анализ текущей ситуации, финансовое планирование, оценка рисков и&nbsp;поиск возможностей для повышения эффективности.</p>
+        </div>
+      </div>
+
+      <ol class="focus">
+        <li class="focus__item reveal">
+          <span class="focus__idx">/01</span>
+          <h3>Анализ текущей ситуации</h3>
+        </li>
+        <li class="focus__item reveal">
+          <span class="focus__idx">/02</span>
+          <h3>Финансовое планирование</h3>
+        </li>
+        <li class="focus__item reveal">
+          <span class="focus__idx">/03</span>
+          <h3>Оценка рисков</h3>
+        </li>
+        <li class="focus__item reveal">
+          <span class="focus__idx">/04</span>
+          <h3>Повышение эффективности</h3>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 02 Activity ============ -->
+  <section class="section section--paper" id="activity">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="section__num">02</span>
+        <span class="section__label">Предмет и цели деятельности</span>
+      </header>
+
+      <div class="activity">
+        <div class="activity__goal reveal">
+          <p class="eyebrow">Основная задача компании</p>
+          <h2 class="h2">Содействовать бизнесу в&nbsp;принятии обоснованных финансовых решений</h2>
+        </div>
+        <p class="activity__text muted reveal">Мы рассматриваем финансовые задачи комплексно: от&nbsp;оценки текущего положения и&nbsp;планирования до&nbsp;поиска точек роста и&nbsp;повышения эффективности использования ресурсов.</p>
+      </div>
+
+      <ol class="path" aria-label="Как мы работаем с финансовыми задачами">
+        <li class="path__step reveal">
+          <span class="path__dot"></span>
+          <span class="path__num">Этап 1</span>
+          <h3>Оценка текущего положения</h3>
+        </li>
+        <li class="path__step reveal">
+          <span class="path__dot"></span>
+          <span class="path__num">Этап 2</span>
+          <h3>Планирование</h3>
+        </li>
+        <li class="path__step reveal">
+          <span class="path__dot"></span>
+          <span class="path__num">Этап 3</span>
+          <h3>Поиск точек роста</h3>
+        </li>
+        <li class="path__step reveal">
+          <span class="path__dot"></span>
+          <span class="path__num">Этап 4</span>
+          <h3>Эффективное использование ресурсов</h3>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 03 Strategy ============ -->
+  <section class="section section--dark strategy" id="strategy">
+    <picture class="strategy__bg" aria-hidden="true">
+      <source srcset="assets/img/bg-stripes.webp" type="image/webp">
+      <img src="assets/img/bg-stripes.jpg" alt="" loading="lazy">
+    </picture>
+
+    <div class="container strategy__inner">
+      <header class="section__head section__head--light reveal">
+        <span class="section__num">03</span>
+        <span class="section__label">Стратегия развития</span>
+      </header>
+
+      <h2 class="statement statement--light reveal">Долгосрочный подход к&nbsp;управлению финансами и&nbsp;поддержка устойчивого развития бизнеса.</h2>
+
+      <div class="pillars">
+        <p class="pillars__intro reveal">Развитие FinAssistance основано на&nbsp;трёх принципах:</p>
+        <div class="pillar reveal">
+          <span class="pillar__num">I</span>
+          <h3>Системный подход</h3>
+          <p>к финансовому консалтингу</p>
+        </div>
+        <div class="pillar reveal">
+          <span class="pillar__num">II</span>
+          <h3>Внимание</h3>
+          <p>к задачам бизнеса</p>
+        </div>
+        <div class="pillar reveal">
+          <span class="pillar__num">III</span>
+          <h3>Практическая применимость</h3>
+          <p>принимаемых решений</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 Services ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="section__num">04</span>
+        <span class="section__label">Продукты и услуги</span>
+      </header>
+
+      <div class="services__intro">
+        <h2 class="h2 reveal">Консультационная поддержка бизнеса</h2>
+        <p class="muted reveal">По вопросам финансового управления, планирования и&nbsp;оценки эффективности.</p>
+      </div>
+
+      <div class="services">
+        <article class="service reveal">
+          <span class="service__num">01</span>
+          <div class="service__body">
+            <h3>Финансовый анализ</h3>
+            <p>Оценка финансового состояния и&nbsp;ключевых показателей бизнеса.</p>
+          </div>
+          <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40V26M18 40V16M28 40V22M38 40V8"/><path d="M4 40h40"/></svg>
+        </article>
+        <article class="service reveal">
+          <span class="service__num">02</span>
+          <div class="service__body">
+            <h3>Финансовое планирование</h3>
+            <p>Планирование ресурсов, доходов, расходов и&nbsp;будущих финансовых потребностей.</p>
+          </div>
+          <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="2"/><path d="M6 19h36M15 5v9M33 5v9M14 27h6M14 34h6M26 27h8"/></svg>
+        </article>
+        <article class="service reveal">
+          <span class="service__num">03</span>
+          <div class="service__body">
+            <h3>Управление ресурсами</h3>
+            <p>Поиск возможностей для более эффективного использования финансовых ресурсов.</p>
+          </div>
+          <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 7v17l12 12"/></svg>
+        </article>
+        <article class="service reveal">
+          <span class="service__num">04</span>
+          <div class="service__body">
+            <h3>Консультации для бизнеса</h3>
+            <p>Поддержка при принятии финансовых решений и&nbsp;оценке возможных сценариев развития.</p>
+          </div>
+          <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24h12l6-14 6 28 6-14h6"/></svg>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 Documents ============ -->
+  <section class="section section--paper" id="documents">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="section__num">05</span>
+        <span class="section__label">Корпоративная информация</span>
+      </header>
+
+      <div class="docs__intro">
+        <h2 class="h2 reveal">Документы</h2>
+        <div class="reveal">
+          <p class="muted">Основные корпоративные, финансовые и&nbsp;иные документы АО&nbsp;«FinAssistance», раскрываемые в&nbsp;соответствии с&nbsp;требованиями к&nbsp;информационной открытости общества.</p>
+          <p class="muted">Документы доступны для ознакомления и&nbsp;представлены в&nbsp;актуальной редакции.</p>
+        </div>
+      </div>
+
+      <div class="docs__filters reveal" role="tablist" aria-label="Категории документов">
+        <button class="chip is-active" role="tab" aria-selected="true" data-filter="all">Все документы</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="corp">Корпоративное управление</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="fin">Финансовая информация</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="sec">Ценные бумаги</button>
+      </div>
+
+      <ul class="docs" id="docs-list" aria-live="polite"></ul>
+    </div>
+  </section>
+
+  <!-- ============ 06 Contacts ============ -->
+  <section class="section" id="contacts">
+    <div class="container">
+      <header class="section__head reveal">
+        <span class="section__num">06</span>
+        <span class="section__label">Контакты</span>
+      </header>
+
+      <div class="contact">
+        <div class="contact__visual reveal">
+          <picture>
+            <source srcset="assets/img/glass-mark.webp" type="image/webp">
+            <img src="assets/img/glass-mark.jpg" alt="" loading="lazy" width="1840" height="1000">
+          </picture>
+          <div class="contact__caption">
+            <h2 class="h2 h2--light">Обсудим задачу вашего бизнеса</h2>
+            <p>Оставьте обращение — мы&nbsp;свяжемся с&nbsp;вами.</p>
+          </div>
+        </div>
+
+        <!-- data-endpoint: адрес обработчика формы (Formspree, свой API, бот Telegram и т. п.) -->
+        <form class="form reveal" id="contact-form" data-endpoint="" novalidate>
+          <div class="field">
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder=" ">
+            <label for="f-name">Имя</label>
+          </div>
+          <div class="field">
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder=" " required>
+            <label for="f-email">Email <span aria-hidden="true">*</span></label>
+            <span class="field__error">Укажите корректный email</span>
+          </div>
+          <div class="field">
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder=" " inputmode="tel">
+            <label for="f-phone">Телефон</label>
+          </div>
+          <div class="field">
+            <textarea id="f-msg" name="message" rows="4" placeholder=" "></textarea>
+            <label for="f-msg">Текст обращения</label>
+          </div>
+          <div class="form__foot">
+            <p class="form__note">Нажимая «Отправить», вы соглашаетесь на&nbsp;обработку персональных данных.</p>
+            <button class="btn btn--primary" type="submit">Отправить
+              <svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+            </button>
+          </div>
+          <div class="form__status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <a class="brand" href="#top" aria-label="FinAssistance — наверх">
+        <img class="brand__mark" src="assets/mark-white.svg" alt="" width="40" height="26">
+        <span class="brand__name">FinAssistance</span>
+      </a>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#about">О компании</a>
+        <a href="#activity">Деятельность</a>
+        <a href="#strategy">Стратегия</a>
+        <a href="#services">Услуги</a>
+        <a href="#documents">Документы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 АО «FinAssistance». Все права защищены.</p>
+      <a href="#documents">Корпоративная информация</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ Document viewer ============ -->
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+  <div class="viewer__bar">
+    <div>
+      <p class="viewer__kicker" id="viewer-kicker"></p>
+      <h2 class="viewer__title" id="viewer-title"></h2>
+    </div>
+    <div class="viewer__actions">
+      <a class="btn btn--ghost-dark btn--sm" id="viewer-open" href="#" target="_blank" rel="noopener">Открыть в Google Drive
+        <svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11 4h5v5M16 4l-7 7"/></svg>
+      </a>
+      <button class="viewer__close" id="viewer-close" aria-label="Закрыть">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="viewer__frame">
+    <div class="viewer__loading">Загрузка документа…</div>
+    <iframe id="viewer-iframe" title="Просмотр документа" allow="autoplay"></iframe>
+  </div>
+</dialog>
+
+<script src="main.js" defer></script>
+</body>
+</html>
